@@ -1,0 +1,29 @@
+[
+    {
+        "host": "db-prod-01",
+        "hysteresis_pct": 3,
+        "id": "1",
+        "threshold_pct": 85,
+        "type": "utilization_pct"
+    },
+    {
+        "host": "app-node-02",
+        "id": "2",
+        "min_delta_gb": 40,
+        "streak_days": 2,
+        "type": "daily_growth_gb"
+    },
+    {
+        "host": "db-prod-01",
+        "id": "3",
+        "lookback_days": 4,
+        "max_days_left": 5,
+        "type": "days_to_full"
+    },
+    {
+        "host": "app-node-02",
+        "id": "4",
+        "min_gap_pct": 25,
+        "type": "inode_divergence"
+    }
+]
